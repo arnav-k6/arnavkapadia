@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <title>Welcome</title>
+    <meta charset="UTF-8">
+</head>
+
+<body id="main" style="background-color: rgb(33, 124, 210); ">
+    <h1 class="a">Test</h1>
+    <h2 class="a">Test</h2>
+    <h3 class="a">Test</h3>
+    <h4 class="a">Test</h4>
+    <h5 class="a">Test</h5>
+    <h6 class="a">Test</h6>
+
+    <form class="checkbox" id="test" action="/gametest.html">
+        <label>If I'm checked, the background turns blue!</label>
+        <input id="cb1" type="checkbox">
+        <script>
+            let cb1 = document.getElementById("cb1");
+            cb1.addEventListener("change", function () {
+                const main = document.getElementById("main");
+                if (cb1.checked) {
+                    main.style.backgroundColor = "rgb(33,124,210)";
+                } else { main.style.backgroundColor = "rgb(255,255,255)" };
+            })
+            if (cb1.checked) {
+                main.style.backgroundColor = "rgb(255,255,255)";
+            } else main.style.backgroundColor = "rgb(33,124,210)";
+        </script>
+
+    </form>
+    <style>
+        .checkbox {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+    </style>
+
+    <div>
+    <a href="gametest.html">Click to open gametest</a>
+    <p>Hi, I'm Arnav Kapadia, a second year electrical engineering student at UBC. I'm really fascinated with how
+        billions of 0s and 1s, and how nanoscopic particles (electrons)
+        make up our electronics, software, and virtually all of our technology, and am eager to pursue a career in chip
+        design and firmware development. On my website, you can
+        browse many of my personal projects, look through my resume, or admire the food I've cooked up.
+    </p>
+    </div>
+
+    <ol>
+        <h3>Ordered List (e.g. 1,2,3)</h3>
+        <li>One</li>
+        <li>Two</li>
+        <li>Three</li>
+    </ol>
+
+    <ul>
+        <h3>Unordered list with bullet points</h3>
+        <li>One</li>
+        <li>Two</li>
+        <li>Three</li>
+    </ul>
+
+    <!--Hello, this is a comment-->
+    <table bgcolor="red" width="200">
+        <thead>
+            <h3>Table using HTML</h3>
+        </thead>
+        <tbody>
+            <tr bgcolor="grey" align="center">
+                <td class="rowelement">1</td>
+                <td class="rowelement">2</td>
+                <td class="rowelement">3</td>
+            </tr>
+
+            <tr bgcolor="grey" align="right">
+                <td class="rowelement">4</td>
+                <td class="rowelement">5</td>
+                <td class="rowelement">6</td>
+            </tr>
+        </tbody>
+
+
+        <style>
+            .rowelement {
+                background-color: rgb(253, 253, 253);
+                size: 5;
+                shape-outside: circle();
+            }
+        </style>
+    </table>
+
+
+    <table style="background-color: #940f0f; width:700px">
+        <thead>
+            <h3 style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+                        font-style: italic
+                        
+                        ">Table using HTML and CSS</h3>
+        </thead>
+        <tbody>
+            <tr bgcolor="grey" align="center">
+                <td width="5">1</td>
+                <td width="5">2</td>
+                <td width="5">3</td>
+            </tr>
+
+            <tr bgcolor="grey" align="right">
+                <td width="5">4</td>
+                <td width="5">5</td>
+                <td width="5">6</td>
+            </tr>
+        </tbody>
+
+    </table>
+
+    <dl>
+        <dt>HTML</dt>
+        <dd>Adds structure to a webpage</dd>
+        <br>
+        <dt>CSS</dt>
+        <dd>Adds aesthetic and looks to a webpage</dd>
+        <br>
+        <dt>JavaScript</dt>
+        <dd>Adds functionality to a webpage</dd>
+    </dl>
+
+
+    <a><img src="externaldependencies/WIN_20251111_03_35_07_Pro.jpg"></a>
+    <audio controls src="externaldependencies/panjabi-mc-mundian-to-bach-ke-made-with-Voicemod.mp3">Click to
+        play</audio>
+</body>
+
+</html>

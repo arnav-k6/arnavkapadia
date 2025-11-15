@@ -1,0 +1,64 @@
+<canvas id="game" width="1000" height="1000"></canvas>
+<script>
+    const canvas = document.getElementById("game");
+    const ctx = canvas.getContext("2d");
+    let x = 50, y = 50, dx = 2, dy = 2;
+
+
+    ctx.fillStyle = "violet";
+    ctx.clearRect(0, 0, 1000, 1000);
+    ctx.fillRect(x, y, 20, 20);
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "ArrowDown") {
+            down();
+        }
+        else if (event.key === "ArrowUp") {
+            up();
+        }
+        else if (event.key === "ArrowRight") {
+            right();
+        }
+        else if (event.key === "ArrowLeft") {
+            left();
+        }
+        ctx.fillStyle = "violet";
+        ctx.clearRect(0, 0, 1000, 1000);
+        ctx.fillRect(x, y, 20, 20);
+
+    });
+
+
+    function down() {
+
+        if (y < 980) {
+            y += dy;
+        }
+    }
+
+    function up() {
+
+        if (y > 0) {
+            y -= dy;
+        }
+
+    }
+
+    function right() {
+
+        if (x < 980) {
+            x += dx;
+        }
+
+
+    }
+
+    function left() {
+
+        if (x > 0) {
+            x -= dx;
+        }
+
+    }
+
+</script>
